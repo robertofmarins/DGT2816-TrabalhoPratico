@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lista de Tarefas</string>
+    <string name="title_doma">Doma Acessível</string>
+    <string name="audio_status_title">Saída de Áudio:</string>
+    <string name="status_speaker">Alto-falante</string>
+    <string name="status_bluetooth">Fone Bluetooth</string>
+    <string name="status_none">Sem Saída de Áudio</string>
+    <string name="btn_read_alert">Ler Alerta</string>
+    <string name="btn_connect_bluetooth">Conectar Bluetooth</string>
+    <string name="default_task_list_title">Alertas e Tarefas</string>
+    
+    <string name="tts_init_failed">Erro ao inicializar TextToSpeech</string>
+    <string name="tts_speaking">Lendo alerta...</string>
+    <string name="tts_no_device_warning">Por favor, conecte uma saída de áudio para ouvir.</string>
+</resources>

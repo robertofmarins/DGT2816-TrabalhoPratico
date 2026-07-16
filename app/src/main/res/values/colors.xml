@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <color name="bg_dark">#FF121212</color>
+    <color name="card_bg">#44FFFFFF</color>
+    <color name="card_bg_selected">#AA00E5FF</color>
+    
+    <!-- Premium Accents -->
+    <color name="accent_teal">#FF00E5FF</color>
+    <color name="accent_magenta">#FFD500F9</color>
+    <color name="text_secondary">#FFB0BEC5</color>
+</resources>
